@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BrightChain DB GUI</string>
+    <string name="title_activity_main">BrightChain DB GUI</string>
+    <string name="package_name">com.brightchain.dbgui</string>
+    <string name="custom_url_scheme">com.brightchain.dbgui</string>
+</resources>
